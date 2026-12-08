@@ -70,6 +70,8 @@ O estudo propõe uma mudança de paradigma na gestão tecnológica escolar por m
 Assista à apresentação completa e à arguição da banca na playlist oficial:
 👉 **[Acessar Playlist no YouTube](LINK_DA_SUA_PLAYLIST_AQUI)**
 
+## Instituição UniFacens
+Segurança Cibernética - 21/09/2024 a 19/09/2026 com carga horária de 450 horas. 
 ---
 
 ## 📌 Como citar este trabalho
